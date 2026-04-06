@@ -1,4 +1,5 @@
 # Tempo MCP Server
+test
 
 A [Model Context Protocol](https://modelcontextprotocol.io/) server that connects AI clients (Claude, Cursor, Windsurf) to your Tempo time-tracking instance in Jira. Use natural language to log, review, edit, and delete worklogs without leaving your editor.
 
